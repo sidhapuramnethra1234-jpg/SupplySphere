@@ -1,11 +1,14 @@
 {
-  "name": "backend",
+  "name": "supplysphere",
   "version": "1.0.0",
   "description": "",
-  "main": "server.js",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
   "scripts": {
-    "test": "jest ../tests/backend.test.js",
-    "start": "node server.js"
+    "test": "jest tests/backend.test.js"
   },
   "keywords": [],
   "author": "",
